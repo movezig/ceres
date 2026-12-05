@@ -49769,3 +49769,13 @@
 {"id":"7f90eba82fc17ec2","ts":"2026-12-05T04:31:51.779Z","date":"2026-12-05","source":"apewisdom","ticker":"CIA","kind":"attention","value":12,"meta":{"rank":48,"upvotes":40,"prev24h":5}}
 {"id":"dbca98d4a432ed46","ts":"2026-12-05T04:31:51.779Z","date":"2026-12-05","source":"apewisdom","ticker":"COST","kind":"attention","value":11,"meta":{"rank":49,"upvotes":16,"prev24h":9}}
 {"id":"4103adf8e97b5a28","ts":"2026-12-05T04:31:51.779Z","date":"2026-12-05","source":"apewisdom","ticker":"DC","kind":"attention","value":11,"meta":{"rank":50,"upvotes":57,"prev24h":10}}
+{"id":"28f641d84e9627bc","ts":"2026-12-05T14:32:31.990Z","date":"2026-12-05","source":"stocktwits","ticker":"NTRA","kind":"attention","value":3037,"meta":{"rank":8,"sector":"HealthTechnology"}}
+{"id":"1c7620f7c3288757","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"SBUX","kind":"attention","value":118427,"meta":{"rank":20,"sector":"ConsumerServices"}}
+{"id":"17ada818f3009ce3","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"VSTM","kind":"attention","value":24451,"meta":{"rank":22,"sector":"HealthTechnology"}}
+{"id":"9bdf43bbfcacea62","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"GEO","kind":"attention","value":11425,"meta":{"rank":24,"sector":"CommercialServices"}}
+{"id":"41bb5348b2a541c2","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"NTNX","kind":"attention","value":14880,"meta":{"rank":25,"sector":"TechnologyServices"}}
+{"id":"b4d2e97d91286606","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"PURR","kind":"attention","value":26598,"meta":{"rank":29,"sector":"Finance"}}
+{"id":"fb85712fafffa5f8","ts":"2026-12-05T14:32:31.991Z","date":"2026-12-05","source":"stocktwits","ticker":"IOVA","kind":"attention","value":21539,"meta":{"rank":30,"sector":"HealthTechnology"}}
+{"id":"f916533604529fac","ts":"2026-12-05T14:32:33.924Z","date":"2026-12-05","source":"apewisdom","ticker":"ECC","kind":"attention","value":13,"meta":{"rank":40,"upvotes":17,"prev24h":11}}
+{"id":"eca5f389d285f5f2","ts":"2026-12-05T14:32:33.925Z","date":"2026-12-05","source":"apewisdom","ticker":"IONQ","kind":"attention","value":13,"meta":{"rank":42,"upvotes":22,"prev24h":18}}
+{"id":"c8b974415c5e1ff7","ts":"2026-12-05T14:32:33.925Z","date":"2026-12-05","source":"apewisdom","ticker":"LINK","kind":"attention","value":11,"meta":{"rank":47,"upvotes":16,"prev24h":7}}
