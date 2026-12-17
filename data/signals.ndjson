@@ -53118,3 +53118,29 @@
 {"id":"20e9c4611ce484e6","ts":"2026-12-17T15:55:08.058Z","date":"2026-12-17","source":"apewisdom","ticker":"RR","kind":"attention","value":8,"meta":{"rank":44,"upvotes":11,"prev24h":4}}
 {"id":"f38952027f9ff02d","ts":"2026-12-17T15:55:08.058Z","date":"2026-12-17","source":"apewisdom","ticker":"IREN","kind":"attention","value":8,"meta":{"rank":46,"upvotes":16,"prev24h":8}}
 {"id":"d856ac451ab86a53","ts":"2026-12-17T15:55:08.058Z","date":"2026-12-17","source":"apewisdom","ticker":"IQ","kind":"attention","value":8,"meta":{"rank":50,"upvotes":13,"prev24h":13}}
+{"id":"eac3152d44fe8a9a","ts":"2026-12-17T20:40:26.334Z","date":"2026-12-16","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Grace Meng","district":"NY06","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"}}
+{"id":"770389395cdca0ae","ts":"2026-12-17T20:40:26.334Z","date":"2026-12-16","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Mark Messmer","district":"IN08","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"}}
+{"id":"6e8088d9e7879957","ts":"2026-12-17T20:40:26.336Z","date":"2026-12-16","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Scott H. Peters","district":"CA50","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"}}
+{"id":"8296d390de853e28","ts":"2026-12-17T20:40:26.622Z","date":"2026-12-17","source":"stocktwits","ticker":"PLTR","kind":"attention","value":326221,"meta":{"rank":3,"sector":"TechnologyServices"}}
+{"id":"5e59e961e5f6c245","ts":"2026-12-17T20:40:26.624Z","date":"2026-12-17","source":"stocktwits","ticker":"LPTH","kind":"attention","value":8821,"meta":{"rank":9,"sector":"ElectronicTechnology"}}
+{"id":"9467e7f15e2346da","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"RUN","kind":"attention","value":23150,"meta":{"rank":13,"sector":"ElectronicTechnology"}}
+{"id":"2c9bc3f3f9cb0c19","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"MGNI","kind":"attention","value":12085,"meta":{"rank":14,"sector":"TechnologyServices"}}
+{"id":"fd6649aa705a96f6","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"AGEN","kind":"attention","value":12976,"meta":{"rank":15,"sector":"HealthTechnology"}}
+{"id":"6244a8c16f6aa54c","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"UUUU","kind":"attention","value":23578,"meta":{"rank":16,"sector":"NonEnergyMinerals"}}
+{"id":"2619dd69254aa980","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"AGLT","kind":"attention","value":15092,"meta":{"rank":17,"sector":"ProducerManufacturing"}}
+{"id":"cae5eb9ac9f8e31e","ts":"2026-12-17T20:40:26.625Z","date":"2026-12-17","source":"stocktwits","ticker":"KODK","kind":"attention","value":37522,"meta":{"rank":18,"sector":"ProducerManufacturing"}}
+{"id":"8d5ed111bae9d8e8","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"CAR","kind":"attention","value":11245,"meta":{"rank":20,"sector":"Finance"}}
+{"id":"da3893ddbf9eb696","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"NN","kind":"attention","value":1307,"meta":{"rank":21,"sector":"TechnologyServices"}}
+{"id":"2eff88873ddb2c1e","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"STX","kind":"attention","value":15360,"meta":{"rank":22,"sector":"ElectronicTechnology"}}
+{"id":"df063cdff63b3606","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"NVTS","kind":"attention","value":27572,"meta":{"rank":24,"sector":"ElectronicTechnology"}}
+{"id":"cee7f231ee1408d8","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"GEO","kind":"attention","value":11418,"meta":{"rank":25,"sector":"CommercialServices"}}
+{"id":"ac08b7d925e88903","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"FIG","kind":"attention","value":16673,"meta":{"rank":26,"sector":"TechnologyServices"}}
+{"id":"333289a05834cd25","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"COHR","kind":"attention","value":12395,"meta":{"rank":27,"sector":"ElectronicTechnology"}}
+{"id":"415031550aab8121","ts":"2026-12-17T20:40:26.626Z","date":"2026-12-17","source":"stocktwits","ticker":"BSX","kind":"attention","value":9204,"meta":{"rank":28,"sector":"HealthTechnology"}}
+{"id":"221ecab69259c3d7","ts":"2026-12-17T20:40:26.627Z","date":"2026-12-17","source":"stocktwits","ticker":"FSLY","kind":"attention","value":36175,"meta":{"rank":30,"sector":"TechnologyServices"}}
+{"id":"3f25a580f0b34b01","ts":"2026-12-17T20:40:28.729Z","date":"2026-12-17","source":"apewisdom","ticker":"NFLX","kind":"attention","value":13,"meta":{"rank":25,"upvotes":26,"prev24h":1}}
+{"id":"c288e20dd838b301","ts":"2026-12-17T20:40:28.730Z","date":"2026-12-17","source":"apewisdom","ticker":"WOLF","kind":"attention","value":13,"meta":{"rank":27,"upvotes":24,"prev24h":1}}
+{"id":"24d221b89035fc6b","ts":"2026-12-17T20:40:28.730Z","date":"2026-12-17","source":"apewisdom","ticker":"NKE","kind":"attention","value":10,"meta":{"rank":37,"upvotes":12,"prev24h":1}}
+{"id":"dcebb23c0ccd11ae","ts":"2026-12-17T20:40:28.730Z","date":"2026-12-17","source":"apewisdom","ticker":"CC","kind":"attention","value":9,"meta":{"rank":42,"upvotes":52,"prev24h":3}}
+{"id":"9ac54cc03e0f9afd","ts":"2026-12-17T20:40:28.730Z","date":"2026-12-17","source":"apewisdom","ticker":"UP","kind":"attention","value":9,"meta":{"rank":45,"upvotes":16,"prev24h":8}}
+{"id":"df9e472704d93bca","ts":"2026-12-17T20:40:28.730Z","date":"2026-12-17","source":"apewisdom","ticker":"RNA","kind":"attention","value":8,"meta":{"rank":50,"upvotes":14,"prev24h":0}}
