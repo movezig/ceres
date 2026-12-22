@@ -54556,3 +54556,21 @@
 {"id":"5eac6c7a38e73a07","ts":"2026-12-22T09:14:49.012Z","date":"2026-12-22","source":"apewisdom","ticker":"CD","kind":"attention","value":8,"meta":{"rank":43,"upvotes":12,"prev24h":4}}
 {"id":"0903d923e5a383f8","ts":"2026-12-22T09:14:49.012Z","date":"2026-12-22","source":"apewisdom","ticker":"TP","kind":"attention","value":7,"meta":{"rank":47,"upvotes":12,"prev24h":3}}
 {"id":"4563ba7b3535832c","ts":"2026-12-22T09:14:49.012Z","date":"2026-12-22","source":"apewisdom","ticker":"MA","kind":"attention","value":6,"meta":{"rank":48,"upvotes":10,"prev24h":2}}
+{"id":"3ecfc1667cf44d7c","ts":"2026-12-22T17:00:35.410Z","date":"2026-12-21","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Jared Moskowitz","district":"FL23","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"}}
+{"id":"7309a63dfe01122a","ts":"2026-12-22T17:00:36.092Z","date":"2026-12-22","source":"stocktwits","ticker":"COHR","kind":"attention","value":12508,"meta":{"rank":1,"sector":"ElectronicTechnology"}}
+{"id":"038c7ebcf2d3a8c9","ts":"2026-12-22T17:00:36.092Z","date":"2026-12-22","source":"stocktwits","ticker":"FLO","kind":"attention","value":1689,"meta":{"rank":3,"sector":"ConsumerNonDurables"}}
+{"id":"6f6d759a9fbb2998","ts":"2026-12-22T17:00:36.092Z","date":"2026-12-22","source":"stocktwits","ticker":"KODK","kind":"attention","value":37683,"meta":{"rank":5,"sector":"ProducerManufacturing"}}
+{"id":"ae678e5ec350658d","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"SNPS","kind":"attention","value":7913,"meta":{"rank":10,"sector":"TechnologyServices"}}
+{"id":"b13b3d4d971515cf","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"LRCX","kind":"attention","value":23231,"meta":{"rank":11,"sector":"ProducerManufacturing"}}
+{"id":"74b492a8752318a4","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"MRVL","kind":"attention","value":56924,"meta":{"rank":14,"sector":"ElectronicTechnology"}}
+{"id":"f43ce3ef9ca4b13c","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"RDDT","kind":"attention","value":37865,"meta":{"rank":16,"sector":"TechnologyServices"}}
+{"id":"e196d3f9e6a1b41f","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"MCD","kind":"attention","value":42920,"meta":{"rank":18,"sector":"ConsumerServices"}}
+{"id":"818b7b7bd814dd3a","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"AAOI","kind":"attention","value":27730,"meta":{"rank":20,"sector":"ElectronicTechnology"}}
+{"id":"22aa289797236bea","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"ELF","kind":"attention","value":13387,"meta":{"rank":21,"sector":"ConsumerNonDurables"}}
+{"id":"6e7567c7991551af","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"F","kind":"attention","value":186189,"meta":{"rank":24,"sector":"ConsumerDurables"}}
+{"id":"9a7bb2fd8cf68701","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"FIG","kind":"attention","value":16660,"meta":{"rank":25,"sector":"TechnologyServices"}}
+{"id":"79336441dc4109e8","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"NOW","kind":"attention","value":46009,"meta":{"rank":28,"sector":"TechnologyServices"}}
+{"id":"4294324c0cd5b589","ts":"2026-12-22T17:00:36.093Z","date":"2026-12-22","source":"stocktwits","ticker":"CIFR","kind":"attention","value":24848,"meta":{"rank":29,"sector":"TechnologyServices"}}
+{"id":"b54e72d7dc04074b","ts":"2026-12-22T17:00:37.927Z","date":"2026-12-22","source":"apewisdom","ticker":"GIS","kind":"attention","value":8,"meta":{"rank":43,"upvotes":12,"prev24h":1}}
+{"id":"ec2494cca9e84203","ts":"2026-12-22T17:00:37.927Z","date":"2026-12-22","source":"apewisdom","ticker":"LRCX","kind":"attention","value":8,"meta":{"rank":44,"upvotes":13,"prev24h":0}}
+{"id":"8b0ae2ed84b0394b","ts":"2026-12-22T17:00:37.927Z","date":"2026-12-22","source":"apewisdom","ticker":"USO","kind":"attention","value":7,"meta":{"rank":46,"upvotes":15,"prev24h":1}}
