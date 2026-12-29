@@ -56284,3 +56284,31 @@
 {"id":"0f6c1cdc0435936f","ts":"2026-12-29T13:46:22.370Z","date":"2026-12-29","source":"apewisdom","ticker":"COKE","kind":"attention","value":5,"meta":{"rank":46,"upvotes":163,"prev24h":0}}
 {"id":"ad5d1fb8dc5befa1","ts":"2026-12-29T13:46:22.370Z","date":"2026-12-29","source":"apewisdom","ticker":"ATR","kind":"attention","value":5,"meta":{"rank":48,"upvotes":10,"prev24h":1}}
 {"id":"748077cc1e08f219","ts":"2026-12-29T13:46:22.370Z","date":"2026-12-29","source":"apewisdom","ticker":"JD","kind":"attention","value":5,"meta":{"rank":49,"upvotes":10,"prev24h":3}}
+{"id":"aae9f93cad0b4b35","ts":"2026-12-29T21:24:23.196Z","date":"2026-12-28","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Suzan K. Delbene","district":"WA01","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"}}
+{"id":"cb96f736a0ccf866","ts":"2026-12-29T21:24:23.201Z","date":"2026-12-28","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"David J. Taylor","district":"OH02","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"}}
+{"id":"2e1e58023410ec54","ts":"2026-12-29T21:24:23.669Z","date":"2026-12-29","source":"stocktwits","ticker":"RDDT","kind":"attention","value":37881,"meta":{"rank":1,"sector":"TechnologyServices"}}
+{"id":"728a6db0e299901e","ts":"2026-12-29T21:24:23.669Z","date":"2026-12-29","source":"stocktwits","ticker":"SKHY","kind":"attention","value":19399,"meta":{"rank":3,"sector":"ElectronicTechnology"}}
+{"id":"06f6c03700a68f9b","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"BSX","kind":"attention","value":9243,"meta":{"rank":7,"sector":"HealthTechnology"}}
+{"id":"5380b53209cf77c3","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"SBUX","kind":"attention","value":118444,"meta":{"rank":8,"sector":"ConsumerServices"}}
+{"id":"2dd671a6c5d906f1","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"ET","kind":"attention","value":23206,"meta":{"rank":9,"sector":"IndustrialServices"}}
+{"id":"676e554edca0b1e0","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"APPS","kind":"attention","value":25165,"meta":{"rank":10,"sector":"TechnologyServices"}}
+{"id":"716e83aafff47eb5","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"NFLX","kind":"attention","value":524294,"meta":{"rank":11,"sector":"TechnologyServices"}}
+{"id":"5fe162cd04f612b5","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"AEHR","kind":"attention","value":15546,"meta":{"rank":12,"sector":"ElectronicTechnology"}}
+{"id":"dd10693be69d5b50","ts":"2026-12-29T21:24:23.670Z","date":"2026-12-29","source":"stocktwits","ticker":"BNTX","kind":"attention","value":19300,"meta":{"rank":13,"sector":"HealthTechnology"}}
+{"id":"6109222783aebc25","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"VZ","kind":"attention","value":56768,"meta":{"rank":21,"sector":"Communications"}}
+{"id":"87649ebf2b908d70","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"NCLH","kind":"attention","value":39645,"meta":{"rank":22,"sector":"ConsumerServices"}}
+{"id":"aa78f5534f3d83a2","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"MRNA","kind":"attention","value":118376,"meta":{"rank":25,"sector":"HealthTechnology"}}
+{"id":"780521137cebb2ed","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"BABA","kind":"attention","value":425562,"meta":{"rank":26,"sector":"RetailTrade"}}
+{"id":"fb924c353799c182","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"BHVN","kind":"attention","value":3586,"meta":{"rank":27,"sector":"HealthTechnology"}}
+{"id":"2fa6d4ef572acd4c","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"AXON","kind":"attention","value":15725,"meta":{"rank":28,"sector":"ElectronicTechnology"}}
+{"id":"3627e9dea89d574c","ts":"2026-12-29T21:24:23.671Z","date":"2026-12-29","source":"stocktwits","ticker":"AKAM","kind":"attention","value":7511,"meta":{"rank":30,"sector":"TechnologyServices"}}
+{"id":"98ab554a54f2980d","ts":"2026-12-29T21:24:25.193Z","date":"2026-12-29","source":"stocktwits","ticker":"PINS","kind":"sentiment","value":77,"meta":{"bull":10,"bear":3}}
+{"id":"7b0dbdb1a806c69a","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"CD","kind":"attention","value":28,"meta":{"rank":11,"upvotes":83,"prev24h":3}}
+{"id":"2afcefa56c0b09ae","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"IONQ","kind":"attention","value":10,"meta":{"rank":26,"upvotes":4,"prev24h":1}}
+{"id":"588aad5ba6401a96","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"TSLA","kind":"attention","value":8,"meta":{"rank":32,"upvotes":14,"prev24h":11}}
+{"id":"85adfeb59de778ff","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"AGI","kind":"attention","value":7,"meta":{"rank":37,"upvotes":15,"prev24h":1}}
+{"id":"84e2323e9a1ab03f","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"USB","kind":"attention","value":6,"meta":{"rank":43,"upvotes":162,"prev24h":0}}
+{"id":"c779ee4ab8d3e189","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"MRNA","kind":"attention","value":6,"meta":{"rank":44,"upvotes":18,"prev24h":0}}
+{"id":"f26a5aaffbf2045e","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"PANW","kind":"attention","value":6,"meta":{"rank":45,"upvotes":8,"prev24h":4}}
+{"id":"f2bba649be817de1","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"AMC","kind":"attention","value":6,"meta":{"rank":48,"upvotes":-12,"prev24h":1}}
+{"id":"4bd55b3990e6a842","ts":"2026-12-29T21:24:25.451Z","date":"2026-12-29","source":"apewisdom","ticker":"IREN","kind":"attention","value":6,"meta":{"rank":50,"upvotes":11,"prev24h":3}}
