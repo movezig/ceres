@@ -57106,3 +57106,25 @@
 {"id":"c6481312dcd5d513","ts":"2026-12-31T08:03:50.522Z","date":"2026-12-31","source":"apewisdom","ticker":"PSA","kind":"attention","value":7,"meta":{"rank":46,"upvotes":37,"prev24h":1}}
 {"id":"c66845358c15dc4f","ts":"2026-12-31T08:03:50.522Z","date":"2026-12-31","source":"apewisdom","ticker":"JPM","kind":"attention","value":7,"meta":{"rank":47,"upvotes":14,"prev24h":2}}
 {"id":"43958d59bb0289b0","ts":"2026-12-31T08:03:50.522Z","date":"2026-12-31","source":"apewisdom","ticker":"BE","kind":"attention","value":7,"meta":{"rank":48,"upvotes":23,"prev24h":3}}
+{"id":"9da89efd58df1087","ts":"2026-12-31T16:33:25.142Z","date":"2026-12-30","source":"houseclerk","ticker":null,"kind":"ptr_filed","value":1,"meta":{"member":"Mark Messmer","district":"IN08","url":"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf"}}
+{"id":"40c5a373361c93dd","ts":"2026-12-31T16:33:25.447Z","date":"2026-12-31","source":"stocktwits","ticker":"DIA","kind":"attention","value":77271,"meta":{"rank":2,"sector":"Miscellaneous"}}
+{"id":"d1ffef012770f5e0","ts":"2026-12-31T16:33:25.447Z","date":"2026-12-31","source":"stocktwits","ticker":"WEN","kind":"attention","value":15882,"meta":{"rank":5,"sector":"ConsumerServices"}}
+{"id":"59965d225f0a96dd","ts":"2026-12-31T16:33:25.447Z","date":"2026-12-31","source":"stocktwits","ticker":"FCX","kind":"attention","value":28637,"meta":{"rank":6,"sector":"NonEnergyMinerals"}}
+{"id":"3935ec516b7bbeb4","ts":"2026-12-31T16:33:25.448Z","date":"2026-12-31","source":"stocktwits","ticker":"SPY","kind":"attention","value":642524,"meta":{"rank":8,"sector":"Miscellaneous"}}
+{"id":"c1a7499b4294c4b3","ts":"2026-12-31T16:33:25.448Z","date":"2026-12-31","source":"stocktwits","ticker":"QXO","kind":"attention","value":5289,"meta":{"rank":10,"sector":"DistributionServices"}}
+{"id":"9540cd77fbb81604","ts":"2026-12-31T16:33:25.448Z","date":"2026-12-31","source":"stocktwits","ticker":"ANT","kind":"attention","value":56835,"meta":{"rank":11,"sector":"TechnologyServices"}}
+{"id":"fd20e73caa51d560","ts":"2026-12-31T16:33:25.448Z","date":"2026-12-31","source":"stocktwits","ticker":"NCLH","kind":"attention","value":39653,"meta":{"rank":16,"sector":"ConsumerServices"}}
+{"id":"388d279fa52a44f6","ts":"2026-12-31T16:33:25.449Z","date":"2026-12-31","source":"stocktwits","ticker":"RDW","kind":"attention","value":24144,"meta":{"rank":17,"sector":"ElectronicTechnology"}}
+{"id":"2953f483203216f4","ts":"2026-12-31T16:33:25.449Z","date":"2026-12-31","source":"stocktwits","ticker":"SES","kind":"attention","value":10022,"meta":{"rank":18,"sector":"ProducerManufacturing"}}
+{"id":"c4f757595ba51e7e","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"SKHY","kind":"attention","value":19479,"meta":{"rank":21,"sector":"ElectronicTechnology"}}
+{"id":"128a74778e4d6db8","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"B","kind":"attention","value":32346,"meta":{"rank":22,"sector":"NonEnergyMinerals"}}
+{"id":"04f03e8299435c68","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"FPS","kind":"attention","value":3841,"meta":{"rank":23,"sector":"ProducerManufacturing"}}
+{"id":"ae6a4c3737e6cbe2","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"PANW","kind":"attention","value":42476,"meta":{"rank":27,"sector":"TechnologyServices"}}
+{"id":"3c309436ba0d72b9","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"AAOI","kind":"attention","value":27783,"meta":{"rank":28,"sector":"ElectronicTechnology"}}
+{"id":"63f99b7010cff949","ts":"2026-12-31T16:33:25.450Z","date":"2026-12-31","source":"stocktwits","ticker":"IONQ","kind":"attention","value":63569,"meta":{"rank":30,"sector":"ElectronicTechnology"}}
+{"id":"80937a2cd249ffa2","ts":"2026-12-31T16:33:25.881Z","date":"2026-12-31","source":"stocktwits","ticker":"ABNB","kind":"sentiment","value":80,"meta":{"bull":4,"bear":1}}
+{"id":"3a22ee68b4e44748","ts":"2026-12-31T16:33:27.299Z","date":"2026-12-31","source":"apewisdom","ticker":"NKE","kind":"attention","value":12,"meta":{"rank":27,"upvotes":29,"prev24h":6}}
+{"id":"2a3964212203c98b","ts":"2026-12-31T16:33:27.300Z","date":"2026-12-31","source":"apewisdom","ticker":"FCX","kind":"attention","value":9,"meta":{"rank":36,"upvotes":19,"prev24h":0}}
+{"id":"65bdb7b7917d40c6","ts":"2026-12-31T16:33:27.300Z","date":"2026-12-31","source":"apewisdom","ticker":"WEN","kind":"attention","value":8,"meta":{"rank":41,"upvotes":11,"prev24h":1}}
+{"id":"e1ca1c9e40aa00eb","ts":"2026-12-31T16:33:27.300Z","date":"2026-12-31","source":"apewisdom","ticker":"RDDT","kind":"attention","value":8,"meta":{"rank":44,"upvotes":18,"prev24h":9}}
+{"id":"fad42517838d5f71","ts":"2026-12-31T16:33:27.300Z","date":"2026-12-31","source":"apewisdom","ticker":"SO","kind":"attention","value":7,"meta":{"rank":47,"upvotes":13,"prev24h":5}}
